@@ -1,3 +1,3 @@
-# Hellow, world!
+# Hellow, GitHub!
 
-Change 1
+It's my first repository.
